@@ -1,0 +1,8 @@
+{
+  "name": "Sổ tay Ngữ pháp V-ing & To-V",
+  "description": "Tổng hợp trọn bộ kiến thức V-ing, To-V và động từ nguyên mẫu có sơ đồ tư duy tương tác, ví dụ song ngữ, bẫy ngữ pháp và 5 dạng bài tập tự chấm kèm đáp án chi tiết.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
